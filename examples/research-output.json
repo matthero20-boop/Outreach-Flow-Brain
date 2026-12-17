@@ -1,0 +1,27 @@
+{
+  "lead_name": "Jane Doe",
+  "title": "Practice Owner",
+  "company": "Example Clinic",
+  "company_url": "https://example-clinic.com",
+  "company_profile": {
+    "overview": "Example Clinic is a private outpatient physical therapy practice … (https://example-clinic.com/about)",
+    "founding_leadership": "Founded in 2015 by Jane Doe, DPT … (https://example-clinic.com/team)",
+    "locations": "Austin, TX (flagship) and Round Rock, TX … (https://example-clinic.com/locations)",
+    "what_it_does": "Orthopedic rehab, sports injury recovery … (https://example-clinic.com/services)",
+    "team": "Not found",
+    "operations": "Careers page lists a front desk coordinator opening … (https://example-clinic.com/careers)"
+  },
+  "signals": [
+    {
+      "signal_type": "admin_hiring",
+      "evidence_quote": "We're hiring a Front Desk Coordinator for our new Round Rock clinic",
+      "concrete_detail": "Front Desk Coordinator, Round Rock",
+      "date": "2026-11-20",
+      "source": "jobs",
+      "url": "https://www.linkedin.com/jobs/view/0000000000",
+      "workload_implication": "Second location adds intake and scheduling load for a lean front desk",
+      "opening_line": "Saw you're staffing up the front desk for the new Round Rock clinic.",
+      "confidence": "high"
+    }
+  ]
+}

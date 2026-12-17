@@ -1,0 +1,14 @@
+{
+  "contact_id": "CONTACT_ID",
+  "first_name": "Jane",
+  "last_name": "Doe",
+  "full_name": "Jane Doe",
+  "email": "jane@example-clinic.com",
+  "company_name": "Example Clinic",
+  "website": "https://example-clinic.com",
+  "Company Linked-In": "https://www.linkedin.com/company/example-clinic",
+  "linkedin_note": "https://www.linkedin.com/in/jane-doe-example",
+  "Title": "Practice Owner",
+  "Industry": "Healthcare",
+  "tags": "hipaa-campaign"
+}

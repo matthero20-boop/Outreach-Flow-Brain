@@ -1,0 +1,23 @@
+{
+  "lead_snapshot": {
+    "who_they_are": "Practice owner of a two-location outpatient PT clinic",
+    "trigger_pain_point": "New Round Rock clinic adds intake and scheduling load",
+    "vwn_offer": "Virtual Assistants (patient coordinators)",
+    "angle": "Free the front desk and clinicians from repetitive intake work",
+    "tone_calibration": "Founder-to-founder, consultative",
+    "relevant_proof_point": "90%+ of inbound inquiries handled within 10 minutes",
+    "assumptions": "None"
+  },
+  "campaign_metadata": {
+    "target_persona": "Outpatient PT practice owner",
+    "pain_point": "Intake load across two sites",
+    "offer": "Virtual Assistants",
+    "tone": "Consultative",
+    "assumptions": "None"
+  },
+  "sequence": [
+    {"step": 1, "type": "Email", "delay_days": 1, "subject": "round rock front desk", "body": "Hi Jane\n\n…\n\nBest,\nAsh Collins"},
+    {"step": 2, "type": "LinkedIn", "delay_days": 3, "body": "Hi Jane, …"},
+    {"step": 5, "type": "SMS", "delay_days": 12, "body": "Hi Jane, it's Ash from Virtual Worker Now. … Reply STOP to opt out."}
+  ]
+}
